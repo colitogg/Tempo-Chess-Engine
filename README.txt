@@ -1,5 +1,7 @@
 ﻿Tempo
 
+Direct Download: https://github.com/colitogg/Tempo-Chess-Engine/releases
+
 Tempo shows a suggested chess move directly on the board with a green arrow. A small, draggable panel displays the same move in coordinates, such as g1 → f3. You play the moves yourself.
 
 Tempo runs the engine locally on 64-bit Windows and works with Google Chrome and Microsoft Edge. Each position gets three seconds of search time, plus engine startup time.
