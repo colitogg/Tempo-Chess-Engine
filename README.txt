@@ -15,7 +15,7 @@ Tempo is designed for practice against bots and position analysis. It stays inac
 INSTALL
 
 1. Open Releases on this repository and download the Windows x64 ZIP attached to the latest release. GitHub’s automatic source archives omit the Windows executables.
-2. Extract the entire ZIP to a permanent folder. Keep Tempo Engine.exe, TempoBridge.exe, and Connect.cmd together.
+2. Extract the entire ZIP to a permanent folder. Keep TempoNext.exe, TempoBridge.exe, and Connect.cmd together.
 3. Run Connect.cmd once. It registers the local connector for Chrome and Edge under your Windows account.
 4. Open chrome://extensions in Chrome or edge://extensions in Edge.
 5. Enable Developer mode, click Load unpacked, and select the extracted Extension folder containing manifest.json.
