@@ -2,7 +2,7 @@
 
 Direct Download: https://github.com/colitogg/Tempo-Chess-Engine/releases
 
-Match Report against Stockfish 19: https://github.com/colitogg/Tempo-Chess-Engine/blob/main/Tempo-Match-Report.txt
+Match Report against Stockfish 19: https://github.com/colitogg/Tempo-Chess-Engine/blob/main/Benchmarks.md
 
 Tempo shows a suggested chess move directly on the board with a green arrow. A small, draggable panel displays the same move in coordinates, such as g1 → f3. You play the moves yourself.
 
