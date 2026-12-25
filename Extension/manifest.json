@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Tempo Next \u2022 Board Overlay",
+  "version": "2.0.1",
+  "description": "Tempo Next arrows on Chess.com Play Bots and Analysis, plus Lichess Analysis.",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "start.js"
+  },
+  "action": {
+    "default_title": "Show Tempo Next"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwYYHtxcrADyx4xqa9HVbJPrEyUDVqDgjFiSm5eoUIXHTosd6PmfayBisL3/5j81IHsbzYmHzn4ATIc7r5d/r3RuA2Xc9xyyTNOjDzyZVuPNS7lM9wTHO7bpuscPw8nZRkLa53EAeMf2NFcAmWdKUISb8Z3TXyV8MameQymwEa63GBpaL7WxAS/Y6zfN+RArIZID/+llPzVPsiIHr3xyGcvLCEAQ9ldd4SnDUf4+Hp/Sh3GGj2aHuCJVBBcvGuajcAzwxzWOWxAo2Kp0fbylY+8L8xVUcppQMYmjdRWi8yXFYvpyEtOg1AlzzwIOxbess/Uc6x1N8sXYAMIuDyRA4yQIDAQAB",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.chess.com/play/computer*",
+        "https://www.chess.com/analysis*",
+        "https://lichess.org/analysis*"
+      ],
+      "js": [
+        "chess.js",
+        "overlay.js"
+      ]
+    }
+  ]
+}
